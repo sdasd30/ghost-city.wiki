@@ -85,6 +85,7 @@ Duplicate these objects as needed,
 
 And use "Edit Shape" to align it the ground
 
+![](https://cdn.discordapp.com/attachments/431245890355855372/926585794146213919/unknown.png)
 ![](https://cdn.discordapp.com/attachments/431245890355855372/926586808312148008/unknown.png)
 
 and remove the old shadow caster objects.
