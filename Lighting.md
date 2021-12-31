@@ -64,3 +64,30 @@ This will break lighting, as it causes backgrounds to cast shadows on themselves
 ![](https://cdn.discordapp.com/attachments/431245890355855372/926583063473946674/unknown.png)
 ![](https://cdn.discordapp.com/attachments/431245890355855372/926583193962954782/unknown.png)
 
+
+If you make any changes to the tileset, the shadows will NOT update, you will need to regenerate them again from the tools menu.
+
+## Enclosed Spaces Bug
+
+For some reason, enclosed rooms will have incredibly broken lighting can exist one way but not the other.
+
+![](https://cdn.discordapp.com/attachments/431245890355855372/926585403916554360/unknown.png)
+![](https://cdn.discordapp.com/attachments/431245890355855372/926585449005322260/unknown.png)
+
+Avoid making enclosed spaces from tiles if possible. If you really need to make an enclosed space, either have a gap leading to a non enclosed space
+
+![](https://cdn.discordapp.com/attachments/431245890355855372/926584911878586418/unknown.png)
+
+Or by custom building your own shadow caster.
+Duplicate these objects as needed, 
+
+![](https://cdn.discordapp.com/attachments/431245890355855372/926585650222886972/unknown.png)
+
+And use "Edit Shape" to align it the ground
+
+![](https://cdn.discordapp.com/attachments/431245890355855372/926586808312148008/unknown.png)
+
+and remove the old shadow caster objects.
+
+
+
