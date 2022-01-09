@@ -2,8 +2,8 @@
 For the sake of consistency, here's a list of terms we've agreed upon & their meanings. 
 
 * **Character**: Includes the categories of Player, Neutral, Enemy, and NPC. 
-   * Player: Is player. What else did you expect?
-   * Neutral: Doesn't attack you. 
+   * **Player**: Is player. What else did you expect?
+   * **Neutral**: Doesn't attack you. 
    * Enemy: Does attack you. 
    * NPC: You can talk & interact to them. 
 * **Object**: GameObject. Yes, this means literally everything. That's object-oriented programming for you.
@@ -18,4 +18,3 @@ For the sake of consistency, here's a list of terms we've agreed upon & their me
    * **Parallax 1**: Layer -2. Consists of closer background elements. Is not affected by light. Parallax background code affects this. Only matters if you're an artist, or working on parallax code. 
    * **Parallax 2**: Layer -3. Consists of background elements closer to the horizon, such as mountains & other faraway objects. Is not affected by light. Parallax background code affects this. Only matters if you're an artist, or working on parallax code. 
    * **Base**: Layer -4. Consists of the sky/other furthest away background elements. Is not affected by light. Parallax background code affects this. Only matters if you're an artist, or working on parallax code. 
-   
