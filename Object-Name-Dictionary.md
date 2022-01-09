@@ -1,4 +1,3 @@
-# Object Name Dictionary
 For the sake of consistency, here's a list of terms we've agreed upon & their meanings. 
 
 * **Character**: Includes the categories of Player, Neutral, Enemy, and NPC. 
