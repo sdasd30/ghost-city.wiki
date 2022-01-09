@@ -1,4 +1,5 @@
-Convention for script naming should be as follows:
+# Naming Scripts
+Naming scripts should be as follows:
 
 `{Object}{Script function}{adjective/description about object (optional)}`
 
@@ -8,3 +9,6 @@ Convention for script naming should be as follows:
 * CameraFollow
 
 I don't have a good example for the adjective/description section. If anyone thinks of one, feel free to add.
+
+
+ 
