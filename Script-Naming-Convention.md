@@ -6,3 +6,5 @@ Convention for script naming should be as follows:
 
 * ObjectIsFlickering
 * CameraFollow
+
+I don't have a good example for the adjective/description section. If anyone thinks of one, feel free to add.
