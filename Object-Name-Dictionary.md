@@ -6,7 +6,9 @@ Includes the categories of Player, Neutral, Enemy, and NPC.
    * **Neutral**: Doesn't attack you. 
    * Enemy: Does attack you. 
    * NPC: You can talk & interact to them. 
-* **Object**: GameObject. Yes, this means literally everything. That's object-oriented programming for you.
+
+## Object
+GameObject. Yes, this means literally everything. That's object-oriented programming for you.
    * Item: You can interact with it. You can put it in your inventory. Not a character. 
    * **Phantom** _(adj)_: Used to refer to objects that are not interactable when light shines on them (e.g. phantom platform, phantom door, phantom space goldfish, etc.)
 
