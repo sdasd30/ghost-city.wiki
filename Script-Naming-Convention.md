@@ -9,4 +9,12 @@ Naming scripts should be as follows:
 * CameraFollow
 * ButtonActivateRed
 
+
+If a script is really obvious or nearly universal, feel free to remove the {Object} portion.
+
+### Examples:
+
+* Attackable
+* CanDie
+* PointLight
  
