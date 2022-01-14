@@ -10,7 +10,7 @@ Naming scripts should be as follows:
 * ButtonActivateRed
 
 
-If a script is really obvious or nearly universal, feel free to remove the {Object} portion.
+If a script is really obvious or nearly universal, feel free to remove the `{Object}` portion.
 
 ### Examples:
 
