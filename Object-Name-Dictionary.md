@@ -20,4 +20,4 @@ Rendering layers (I believe?)/ Z values. If you're not an artist, layers -1 to 1
    * **Background**: Layer -1. Is affected by light. Is not 'solid' to the player. Includes close background objects, like a wall parallel to the player.
    * **Parallax 1**: Layer -2. Consists of closer background elements. Is not affected by light. Parallax background code affects this. Only matters if you're an artist, or working on parallax code. 
    * **Parallax 2**: Layer -3. Consists of background elements closer to the horizon, such as mountains & other faraway objects. Is not affected by light. Parallax background code affects this. Only matters if you're an artist, or working on parallax code. 
-   * **Base**: Layer -4. Consists of the sky/other furthest away background elements. Is not affected by light. Parallax background code affects this. Only matters if you're an artist, or working on parallax code. 
+   * **Distant**: Layer -4. Consists of the sky/other furthest away background elements. Is not affected by light. Parallax background code affects this. Only matters if you're an artist, or working on parallax code. 
