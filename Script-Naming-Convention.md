@@ -5,10 +5,8 @@ Naming scripts should be as follows:
 
 ### Examples:
 
-* ObjectIsFlickering
+* LightFlickering
 * CameraFollow
-
-I don't have a good example for the adjective/description section. If anyone thinks of one, feel free to add.
-
+* ButtonActivateRed
 
  
